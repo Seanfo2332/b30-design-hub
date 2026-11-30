@@ -2,16 +2,16 @@
   "sources": {
     "impeccable": {
       "repo": "pbakaus/impeccable",
-      "commit": "b4bff1626c344067788c2679f048a20057c7cc5a",
-      "commitDate": "2026-11-11",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "commitDate": "2026-11-28",
       "installed": [
         "skills/impeccable"
       ]
     },
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "commit": "6ae86f61f520d6ca229d2f40e070410638c908c5",
-      "commitDate": "2026-11-10",
+      "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "commitDate": "2026-11-30",
       "installed": [
         "skills/ui-ux-pro-max",
         "skills/banner-design",
@@ -24,8 +24,8 @@
     },
     "frontend-design": {
       "repo": "anthropics/claude-plugins-official",
-      "commit": "e0ab6e51219eef74e417a0e1d89e5d53e5e763d4",
-      "commitDate": "2026-11-12",
+      "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+      "commitDate": "2026-11-25",
       "installed": [
         "skills/frontend-design"
       ]
@@ -47,14 +47,15 @@
     },
     "threejs-graphics": {
       "repo": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
-      "commit": "53eb5a24097425d82532ec33697ad472750132a4",
-      "commitDate": "2026-10-22",
+      "commit": "3bd9528cd38c957b213692e1919d8282f1af59be",
+      "commitDate": "2026-11-27",
       "installed": [
         "skills/threejs-atmosphere-aerial-perspective",
         "skills/threejs-bloom",
         "skills/threejs-camera-direction",
         "skills/threejs-exposure-color-grading",
         "skills/threejs-image-pipeline",
+        "skills/threejs-lighting-and-gi",
         "skills/threejs-parallax-occlusion-mapping",
         "skills/threejs-precipitation-surfaces",
         "skills/threejs-procedural-animation",
@@ -66,11 +67,14 @@
         "skills/threejs-procedural-vegetation",
         "skills/threejs-procedural-vfx",
         "skills/threejs-raymarched-space-effects",
+        "skills/threejs-reference-reading",
         "skills/threejs-screen-space-ambient-occlusion",
         "skills/threejs-shadow-systems",
         "skills/threejs-skill-router",
         "skills/threejs-spectral-ocean",
+        "skills/threejs-temporal-stability",
         "skills/threejs-temporal-surfaces",
+        "skills/threejs-terrain-and-landscapes",
         "skills/threejs-visual-validation",
         "skills/threejs-volumetric-clouds",
         "skills/threejs-water-optics"
@@ -78,11 +82,12 @@
     },
     "threejs-game-skills": {
       "repo": "majidmanzarpour/threejs-game-skills",
-      "commit": "8286774b22a2566bf894dbc825825c16921866af",
-      "commitDate": "2026-09-27",
+      "commit": "8cbda8bbfeb9b47b4c683bc32edb9bf04e3e16e2",
+      "commitDate": "2026-11-27",
       "installed": [
         "skills/threejs-3d-generator",
         "skills/threejs-aaa-graphics-builder",
+        "skills/threejs-aaa-vfx-builder",
         "skills/threejs-audio-generator",
         "skills/threejs-debug-profiler",
         "skills/threejs-game-director",
@@ -94,8 +99,8 @@
     },
     "everything-claude-code": {
       "repo": "affaan-m/everything-claude-code",
-      "commit": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
-      "commitDate": "2026-11-06",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commitDate": "2026-11-19",
       "installed": [
         "skills/frontend-slides",
         "skills/ui-demo",
@@ -114,36 +119,36 @@
     },
     "rea": {
       "repo": "morluto/rea",
-      "commit": "d74549e495c58eb4a560279fd9f05508401ea0a0",
-      "commitDate": "2026-11-12",
+      "commit": "220374038be5c7fedb465d81ba21b2c8a2886651",
+      "commitDate": "2026-11-30",
       "installed": [
         "skills/reverse-engineer-anything"
       ]
     },
     "unslop": {
       "repo": "heydamir/unslop",
-      "commit": "97daa3eb365670ea3f87ed85356cbfcee18105a5",
-      "commitDate": "2026-11-09",
+      "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+      "commitDate": "2026-11-15",
       "installed": [
         "skills/unslop"
       ]
     },
     "modern-web-guidance": {
       "repo": "GoogleChrome/modern-web-guidance",
-      "commit": "4dd968349e54ca45a05dd5c818fb035c9054b022",
-      "commitDate": "2026-11-10",
+      "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+      "commitDate": "2026-11-23",
       "installed": []
     },
     "floorplan": {
       "repo": "haydenschmitty/floorplan",
-      "commit": "8195eb6898c4f4403a4ee741fa3d3d570aa8c505",
-      "commitDate": "2026-11-10",
+      "commit": "94f81b463b7617e06d873ac71323ce71644c8399",
+      "commitDate": "2026-11-16",
       "installed": []
     },
     "craft-anything": {
       "repo": "storytold/craft-anything",
-      "commit": "4a4b06d2813cd24821bd9bbdd670b75c21079804",
-      "commitDate": "2026-11-12",
+      "commit": "eef222591de04eb8d2224e6a6eb33429bdac00dc",
+      "commitDate": "2026-11-30",
       "installed": [
         "skills/craft-anything/SKILL.md",
         "skills/craft-anything/references/recovery.md"

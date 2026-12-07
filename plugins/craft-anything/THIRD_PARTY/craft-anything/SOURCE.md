@@ -3,7 +3,7 @@
 - Source: https://github.com/storytold/craft-anything
 - Author: ArtCraft Team and the Craft Anything contributors
 - Licence: MIT OR Apache-2.0
-- Pinned commit: eef222591de04eb8d2224e6a6eb33429bdac00dc
+- Pinned commit: aae947d7d55254db03ca3f140ee5468b7ef6d537
 - Copied into this plugin: `skills/craft-anything/SKILL.md`, `skills/craft-anything/references/recovery.md`
 - Notes: Only the skill text is included, renamed from the file names used inside the upstream setup crate. The ArtCraft name and logos are trademarks and are not included.
 
